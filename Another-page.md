@@ -1,2 +1,2 @@
 Another page
-[[Home|#home]]
+[[Home|Home]]
